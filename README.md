@@ -1,4 +1,4 @@
-# ITHP-DPDF Dual Path with Learnable Global Queries
+# FCTS
 
 This model predicts a sentiment score from text, acoustic features, and visual
 features. The global path applies learnable queries to the ITHP bottleneck
