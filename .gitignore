@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local experiment artifacts
+datasets/
+data/
+checkpoints*/
+outputs/
+logs/
+runs/
+wandb/
+analysis_exports*/
+*.log
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
